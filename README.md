@@ -32,10 +32,10 @@ I build hardware that senses and sees — **firmware and signal chains, edge AI,
 
 ## Toolbox
 
-**Firmware & hardware** — Embedded C · Verilog (lab) · TI C2000 · 8/32-bit microcontrollers · ARM Cortex-A76 (Raspberry Pi 5) · ADS1115 16-bit ADC · CD74HC4067 muxes · MPU-6050 IMU · GPS · stepper and servo control
-**Interfaces** — UART / SCI · I2C · USB serial · ESP-NOW · MQTT
-**Software & AI** — Python · NumPy · SciPy · PyTorch · OpenCV · YOLO · RF-DETR · OC-SORT / Kalman tracking · CUDA (FP16, CUDA graphs) · ONNX · pytest
-**Web** — React · Node.js · Express · MongoDB · JWT
+- **Firmware & hardware** — Embedded C · Verilog (lab) · TI C2000 · 8/32-bit microcontrollers · ARM Cortex-A76 (Raspberry Pi 5) · ADS1115 16-bit ADC · CD74HC4067 muxes · MPU-6050 IMU · GPS · stepper and servo control
+- **Interfaces** — UART / SCI · I2C · USB serial · ESP-NOW · MQTT
+- **Software & AI** — Python · NumPy · SciPy · PyTorch · OpenCV · YOLO · RF-DETR · OC-SORT / Kalman tracking · CUDA (FP16, CUDA graphs) · ONNX · pytest
+- **Web** — React · Node.js · Express · MongoDB · JWT
 
 ---
 
